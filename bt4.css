@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.click {
+  margin: 100px 100px;
+  text-align: center;
+  font-size: xx-large;
+  width: 300px;
+  height: 300px;
+  color: black;
+  background-color: green;
+}
+.click:hover {
+  transform: rotate(45deg);
+  cursor: pointer;
+}
